@@ -1,4 +1,4 @@
-# study-angular-framework-core
+# angular-framework-core
 
 > A comprehensive modern Angular 19 architectural lab and progressive cookbook demonstrating standalone component design, Signal-based reactivity, custom attribute directives, and pure transform pipes.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`angular` is an engineering reference repository organized as a multi-module laboratory exploring the paradigms introduced in **Angular 19**, modern **TypeScript 5.7**, and reactive web architecture. Rather than a single monolithic app, the repository is structured into isolated, progressive modules that trace the evolution from raw TypeScript constructs to full component composition and DOM manipulation.
+`angular-framework-core` is an engineering reference repository organized as a multi-module laboratory exploring the paradigms introduced in **Angular 19**, modern **TypeScript 5.7**, and reactive web architecture. Rather than a single monolithic app, the repository is structured into isolated, progressive modules that trace the evolution from raw TypeScript constructs to full component composition and DOM manipulation.
 
 * **Context:** Architectural proof-of-concept and progressive educational reference targeting Angular 19 idioms: default standalone components, the unified Signals API (`input()`, `output()`, `viewChild()`), OnPush change detection, custom pipes, and host element lifecycle directives.
 * **Key Patterns:**
@@ -20,7 +20,7 @@
 ### Multi-Module Repository Topology
 
 ```
-angular/
+angular-framework-core/
 ├── 01_intro-cli/
 │   └── my-app/                          # Angular CLI 19 Scaffolding & Workspace baseline
 │       ├── angular.json                 # CLI build and test configurations
